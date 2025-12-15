@@ -1,0 +1,65 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.VerifyReferenceTrimCompatibility = 
+build_property.VerifyReferenceAotCompatibility = 
+build_property.TargetFramework = net10.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = browser
+build_property.RootNamespace = P8_IT330
+build_property.RootNamespace = P8_IT330
+build_property.ProjectDir = C:\Users\fdand\Documents\SEMESTRE 3\IT 330_Conception des interfaces pour les systèmes intéractifs\Projet\PV2\P8_IT330\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = false
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\fdand\Documents\SEMESTRE 3\IT 330_Conception des interfaces pour les systèmes intéractifs\Projet\PV2\P8_IT330
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 10.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/fdand/Documents/SEMESTRE 3/IT 330_Conception des interfaces pour les systèmes intéractifs/Projet/PV2/P8_IT330/App.razor]
+build_metadata.AdditionalFiles.TargetPath = QXBwLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fdand/Documents/SEMESTRE 3/IT 330_Conception des interfaces pour les systèmes intéractifs/Projet/PV2/P8_IT330/Pages/Analyse.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQW5hbHlzZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fdand/Documents/SEMESTRE 3/IT 330_Conception des interfaces pour les systèmes intéractifs/Projet/PV2/P8_IT330/Pages/Configuration.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ29uZmlndXJhdGlvbi5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fdand/Documents/SEMESTRE 3/IT 330_Conception des interfaces pour les systèmes intéractifs/Projet/PV2/P8_IT330/Pages/Index.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXgucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fdand/Documents/SEMESTRE 3/IT 330_Conception des interfaces pour les systèmes intéractifs/Projet/PV2/P8_IT330/Pages/NotFound.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTm90Rm91bmQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fdand/Documents/SEMESTRE 3/IT 330_Conception des interfaces pour les systèmes intéractifs/Projet/PV2/P8_IT330/Shared/Snowfall.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXFNub3dmYWxsLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fdand/Documents/SEMESTRE 3/IT 330_Conception des interfaces pour les systèmes intéractifs/Projet/PV2/P8_IT330/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fdand/Documents/SEMESTRE 3/IT 330_Conception des interfaces pour les systèmes intéractifs/Projet/PV2/P8_IT330/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE1haW5MYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-k2esuypq5r
+
+[C:/Users/fdand/Documents/SEMESTRE 3/IT 330_Conception des interfaces pour les systèmes intéractifs/Projet/PV2/P8_IT330/Layout/NavMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE5hdk1lbnUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-cnxi5e3avx

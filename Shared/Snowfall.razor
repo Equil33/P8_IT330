@@ -1,0 +1,72 @@
+<style>
+    .snowflake {
+        position: fixed;
+        background-color: white;
+        border-radius: 50%;
+        pointer-events: none;
+        z-index: 1000;
+        opacity: 0.8;
+        animation: fall linear infinite;
+        will-change: transform;
+    }
+
+    @@keyframes fall {
+        0% {
+            transform: translateY(-10px) translateX(0);
+        }
+        100% {
+            transform: translateY(calc(100vh + 20px)) translateX(50px);
+        }
+    }
+</style>
+
+@inject IJSRuntime JSRuntime
+
+@if (ShowSnowfall)
+{
+    <div id="snowflakes-container" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1;">
+        @for (int i = 0; i < 100; i++)
+        {
+            var size = rnd.Next(3, 12);
+            var left = rnd.Next(0, 100);
+            var duration = rnd.Next(5, 15);
+            var delay = rnd.Next(0, 10);
+            var opacity = (rnd.Next(5, 10) / 10.0).ToString("0.0", System.Globalization.CultureInfo.InvariantCulture);
+            var animationName = $"fall-{i}";
+            
+            <style>
+                @@keyframes @animationName {
+                    0% {
+                        transform: translateY(-@(size)px) translateX(@(rnd.Next(-20, 20))px);
+                        opacity: 0;
+                    }
+                    10% {
+                        opacity: @opacity;
+                    }
+                    90% {
+                        opacity: @opacity;
+                    }
+                    100% {
+                        transform: translateY(calc(100vh + @(size)px)) translateX(@(rnd.Next(-20, 20))px);
+                        opacity: 0;
+                    }
+                }
+            </style>
+            
+            <div class="snowflake" 
+                 style="width: @(size)px; 
+                        height: @(size)px; 
+                        left: @(left)vw; 
+                        animation-name: @animationName; 
+                        animation-duration: @(duration)s; 
+                        animation-delay: @(delay)s;
+                        animation-iteration-count: infinite;
+                        opacity: 0;"></div>
+        }
+    </div>
+}
+
+@code {
+    [Parameter] public bool ShowSnowfall { get; set; } = true;
+    private Random rnd = new Random();
+}

@@ -1,0 +1,206 @@
+@page "/"
+@using P8_IT330.Models
+
+<!-- Titre de la page -->
+<h1 class="page-title" >Tableau de Bord de Statistiques</h1>
+
+<!-- Barre de navigation -->
+<nav class="nav">
+    <a href="/" class="nav-link active">Accueil</a>
+    <a href="/analyse" class="nav-link">Analyse</a>
+    <a href="/configuration" class="nav-link">Configuration</a>
+</nav>
+
+<div class="premium-card">
+    <h3>Premium Access</h3>
+    <p>Compte actif</p>
+</div>
+
+
+<!-- Section Vue d'ensemble -->
+<div class="premium-card">
+    <h2 class="section-title">Vue d'ensemble</h2>
+    <div class="cards-container">
+        @foreach (var card in statCards)
+        {
+            <div class="stat-card">
+                <div class="card-icon" style="background-color: @card.IconColor">
+                    <span class="@card.IconClass"></span>
+                </div>
+                <div class="card-content">
+                    <h3>@card.Title</h3>
+                    <p class="card-value">@card.Value</p>
+                    <p class="card-percentage @(card.IsPositive ? "positive" : "negative")">
+                        @(card.IsPositive ? "↑" : "↓") @card.Percentage%
+                    </p>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+
+
+<div class="premium-card">
+    <h2 class="section-title">Vue d'ensemble</h2>
+    <div class="cards-container">
+        @foreach (var card in hhh)
+        {
+            <div class="stat-card">
+                <div class="card-icon" style="background-color: @card.IconColor">
+                    <span class="@card.IconClass"></span>
+                </div>
+                <div class="card-content">
+                    <h3>@card.Title</h3>
+                    <p class="card-value">@card.Value</p>
+                    <p class="card-percentage @(card.IsPositive ? "positive" : "negative")">
+                        @(card.IsPositive ? "↑" : "↓") @card.Percentage%
+                    </p>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+<!-- Section Activité Récente -->
+<div class="premium-card">
+    <h2 class="section-title">Activité Récente</h2>
+    <div class="activity-list">
+        @foreach (var activity in recentActivities)
+        {
+            <div class="activity-item">
+                <span class="activity-type">@activity.Type</span>
+                <p class="activity-description">@activity.Description</p>
+                <span class="activity-time">@activity.TimeAgo</span>
+            </div>
+        }
+    </div>
+</div>
+
+<!-- Section Objectifs du Mois -->
+<div class="premium-card">
+    <h2 class="section-title">Objectifs du Mois</h2>
+    @foreach (var goal in monthlyGoals)
+    {
+        <div class="goal-item">
+            <div class="goal-header">
+                <span>@goal.Title</span>
+                <span>@goal.CurrentValue / @goal.TargetValue</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress" style="width: @(goal.Percentage)%"></div>
+            </div>
+            <span class="goal-percentage">@goal.Percentage% comprennant le salaire de 40000 complété</span>
+        </div>
+    }
+</div>
+
+@code {
+    // Liste des cartes de statistiques
+    private List<StatCard> statCards = new();
+
+    private List<StatCard> hhh = new();
+    
+    // Liste des activités récentes
+    private List<RecentActivity> recentActivities = new();
+    
+    // Objectifs mensuels
+    private List<Goal> monthlyGoals = new();
+
+    protected override void OnInitialized()
+    {
+        // Initialisation des cartes de statistiques
+        statCards = new List<StatCard>
+        {
+            new StatCard 
+            { 
+                Title = "Revenus Totaux", 
+                Value = "45 678 FCFA", 
+                Percentage = 12.5, 
+                IsPositive = true,
+                IconClass = "fas fa-dollar-sign",
+                IconColor = "#4CAF50"
+            },
+            new StatCard 
+            { 
+                Title = "Commandes", 
+                Value = "892", 
+                Percentage = 2.1, 
+                IsPositive = false,
+                IconClass = "fas fa-shopping-cart",
+                IconColor = "#9C27B0"
+            },
+        };
+
+        hhh = new List<StatCard>
+        {
+            new StatCard 
+            { 
+                Title = "J'ai grave faim", 
+                Value = "45 678 FCFA", 
+                Percentage = 12.5, 
+                IsPositive = true,
+                IconClass = "fas fa-dollar-sign",
+                IconColor = "#4CAF50"
+            },
+        };
+
+
+        // Initialisation des activités récentes
+        recentActivities = new List<RecentActivity>
+        {
+            new RecentActivity 
+            { 
+                Type = "Nouvelle commande", 
+                Description = "Commande #3421 de 150000 F", 
+                TimeAgo = "Il y a 5min" 
+            },
+            new RecentActivity 
+            { 
+                Type = "Nouvel utilisateur", 
+                Description = "Faiz Martin s'est inscrite", 
+                TimeAgo = "Il y a 12min" 
+            },
+            new RecentActivity 
+            { 
+                Type = "Paiement reçu", 
+                Description = "Paiement de 2,450,000 F validé", 
+                TimeAgo = "Il y a 1h" 
+            },
+            new RecentActivity 
+            { 
+                Type = "Objectif atteint", 
+                Description = "Objectif de revenus mensuel", 
+                TimeAgo = "Il y a 2h" 
+            }
+        };
+
+        // Initialisation des objectifs mensuels
+        monthlyGoals = new List<Goal>
+        {
+            new Goal 
+            { 
+                Title = "Objectifs Revenus mensuels", 
+                CurrentValue = "45678", 
+                TargetValue = "50 000", 
+                Percentage = 91 
+            },
+            new Goal 
+            { 
+                Title = "Dépenses du mois", 
+                CurrentValue = "24000", 
+                TargetValue = "*", 
+                Percentage = 89 
+            }
+        };
+    }
+
+    // Classe pour les objectifs
+    public class Goal
+    {
+        public string Title { get; set; } = string.Empty;
+        public string CurrentValue { get; set; } = string.Empty;
+        public string TargetValue { get; set; } = string.Empty;
+        public int Percentage { get; set; }
+    }
+}

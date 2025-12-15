@@ -1,0 +1,177 @@
+@page "/analyse"
+@using P8_IT330.Models
+
+<!-- Titre de la page -->
+<h1 class="page-title">Analyse des Données</h1>
+
+<!-- Barre de navigation -->
+<nav class="nav">
+    <a href="/" class="nav-link">Accueil</a>
+    <a href="/analyse" class="nav-link active">Analyse</a>
+    <a href="/configuration" class="nav-link">Configuration</a>
+</nav>
+
+<!-- Section Évolution des Revenus -->
+<div class="premium-card">
+    <h2 class="section-title">Évolution des Revenus</h2>
+    <div class="chart-container">
+        <div class="chart-legend">
+            <span class="legend-item"><span class="legend-color" style="background-color: #2196F3;"></span> Revenus</span>
+            <span class="legend-item"><span class="legend-color" style="background-color: #9C27B0;"></span> Marges</span>
+        </div>
+        <!-- Graphique simple avec des barres et lignes en CSS pur -->
+        <div class="simple-chart">
+            <div class="chart-grid">
+                <div class="grid-line"></div>
+                <div class="grid-line"></div>
+                <div class="grid-line"></div>
+            </div>
+            <div class="chart-bars">
+                <div class="bar-container">
+                    <div class="bar" style="height: 40%;">
+                        <div class="line" style="height: 30%;"></div>
+                    </div>
+                    <span>26 Oct</span>
+                </div>
+                <div class="bar-container">
+                    <div class="bar" style="height: 60%;">
+                        <div class="line" style="height: 40%;"></div>
+                    </div>
+                    <span>27</span>
+                </div>
+                <div class="bar-container">
+                    <div class="bar" style="height: 80%;">
+                        <div class="line" style="height: 60%;"></div>
+                    </div>
+                    <span>28</span>
+                </div>
+                <div class="bar-container">
+                    <div class="bar" style="height: 50%;">
+                        <div class="line" style="height: 45%;"></div>
+                    </div>
+                    <span>29</span>
+                </div>
+                <div class="bar-container">
+                    <div class="bar" style="height: 70%;">
+                        <div class="line" style="height: 50%;"></div>
+                    </div>
+                    <span>30</span>
+                </div>
+                <div class="bar-container">
+                    <div class="bar" style="height: 90%;">
+                        <div class="line" style="height: 70%;"></div>
+                    </div>
+                    <span>31</span>
+                </div>
+                <div class="bar-container">
+                    <div class="bar" style="height: 100%;">
+                        <div class="line" style="height: 85%;"></div>
+                    </div>
+                    <span>1 Nov</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Section Utilisateurs par Source -->
+<div class="premium-card">
+    <h2 class="section-title">Utilisateurs par Source</h2>
+    <div class="pie-chart-container">
+        <div class="pie-chart">
+            <div class="pie-segment" style="--start: 0; --value: 37; --color: #4CAF50;"></div>
+            <div class="pie-segment" style="--start: 37; --value: 25; --color: #2196F3;"></div>
+            <div class="pie-segment" style="--start: 62; --value: 11; --color: #9C27B0;"></div>
+            <div class="pie-segment" style="--start: 73; --value: 9; --color: #FF9800;"></div>
+            <div class="pie-segment" style="--start: 82; --value: 7; --color: #F44336;"></div>
+            <div class="pie-segment" style="--start: 89; --value: 7; --color: #00BCD4;"></div>
+            <div class="pie-segment" style="--start: 96; --value: 4; --color: #9E9E9E;"></div>
+            <div class="pie-center"></div>
+        </div>
+        <div class="pie-legend">
+            <div class="legend-item"><span class="legend-color" style="background-color: #4CAF50;"></span> Recherche (37%)</div>
+            <div class="legend-item"><span class="legend-color" style="background-color: #2196F3;"></span> Direct (25%)</div>
+            <div class="legend-item"><span class="legend-color" style="background-color: #9C27B0;"></span> Social (11%)</div>
+            <div class="legend-item"><span class="legend-color" style="background-color: #FF9800;"></span> Email (9%)</div>
+            <div class="legend-item"><span class="legend-color" style="background-color: #F44336;"></span> Publicité (7%)</div>
+            <div class="legend-item"><span class="legend-color" style="background-color: #00BCD4;"></span> Référence (7%)</div>
+            <div class="legend-item"><span class="legend-color" style="background-color: #9E9E9E;"></span> Autres (4%)</div>
+        </div>
+    </div>
+</div>
+
+<!-- Section Performance par Catégorie -->
+<div class="premium-card">
+    <h2 class="section-title">Performance par Catégorie</h2>
+    <div class="bar-chart-container">
+        <div class="bar-chart">
+            <div class="bar-chart-item">
+                <div class="bar-label">Électronique</div>
+                <div class="bar-bg">
+                    <div class="bar-fill" style="width: 80%;"></div>
+                </div>
+                <div class="bar-value">80%</div>
+            </div>
+            <div class="bar-chart-item">
+                <div class="bar-label">Vêtements</div>
+                <div class="bar-bg">
+                    <div class="bar-fill" style="width: 65%;"></div>
+                </div>
+                <div class="bar-value">65%</div>
+            </div>
+            <div class="bar-chart-item">
+                <div class="bar-label">Maison</div>
+                <div class="bar-bg">
+                    <div class="bar-fill" style="width: 45%;"></div>
+                </div>
+                <div class="bar-value">45%</div>
+            </div>
+            <div class="bar-chart-item">
+                <div class="bar-label">Sports</div>
+                <div class="bar-bg">
+                    <div class="bar-fill" style="width: 30%;"></div>
+                </div>
+                <div class="bar-value">30%</div>
+            </div>
+            <div class="bar-chart-item">
+                <div class="bar-label">Livres</div>
+                <div class="bar-bg">
+                    <div class="bar-fill" style="width: 25%;"></div>
+                </div>
+                <div class="bar-value">25%</div>
+            </div>
+            <div class="bar-chart-item">
+                <div class="bar-label">Autre</div>
+                <div class="bar-bg">
+                    <div class="bar-fill" style="width: 15%;"></div>
+                </div>
+                <div class="bar-value">15%</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Section Taux de Conversion -->
+<div class="premium-card">
+    <h2>Taux de Conversion</h2>
+    <div class="line-chart-container">
+        <div class="line-chart">
+            <div class="line-chart-grid">
+                <div class="grid-line"></div>
+                <div class="grid-line"></div>
+                <div class="grid-line"></div>
+                <div class="grid-line"></div>
+            </div>
+            <div class="line-chart-area" style="--points: 0.2,0.3,0.4,0.35,0.5,0.6,0.7;"></div>
+            <div class="line-chart-labels">
+                <span>26 Oct</span>
+                <span>27</span>
+                <span>28</span>
+                <span>29</span>
+                <span>30</span>
+                <span>31</span>
+                <span>1 Nov</span>
+            </div>
+        </div>
+    </div>
+</div>
